@@ -1,4 +1,4 @@
-import * as ingredientsService from "../services/ingredients.services.js";
+import * as ingredientsService from "../services/ingredients.service.js";
 
 export async function addIngredient(req, res, next) {
   try {

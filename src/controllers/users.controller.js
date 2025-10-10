@@ -1,5 +1,4 @@
-// src/controllers/users.controller.js
-import * as usersService from "../services/users.services.js";
+import * as usersService from "../services/users.service.js";
 
 export async function createUser(req, res, next) {
   try {
